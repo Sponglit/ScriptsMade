@@ -1,0 +1,18 @@
+-- WUT2W BABY
+print('loaded muahahaha')
+print('wut is cool!')
+
+while task.wait() do
+    for i = 1, 5 do
+        local args = {
+			"Louder"
+		}
+		game:GetService("ReplicatedStorage"):WaitForChild("Click"):FireServer(unpack(args))
+
+		local args = {
+			"Louder"
+		}
+		game:GetService("ReplicatedStorage"):WaitForChild("Sound"):FireServer(unpack(args))
+
+    end
+end
